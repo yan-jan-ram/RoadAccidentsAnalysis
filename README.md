@@ -106,7 +106,7 @@ Measures Table
 
 #### Structure
 
-![Data Model](DataModeling.webp)
+![Data Model](Screenshots/DataModeling.png)
 
 The Calendar table is connected to the Accident Data table through a one-to-many relationship, enabling time-based calculations and year-over-year comparisons.
 
@@ -299,7 +299,7 @@ The Power BI dashboard provides a consolidated view of road accident performance
 
 ### 1. Overall Dashboard
 
-![Road Accident Dashboard](Overall.webp)
+![Road Accident Dashboard](Screenshots/Overall.png)
 
 #### Shows key performance indicators:
 
@@ -313,7 +313,7 @@ The Power BI dashboard provides a consolidated view of road accident performance
 
 ### 2. Vehicle Type Analysis
 
-![Vehicle Type Casualties](VehicleTypeCasualties.webp)
+![Vehicle Type Casualties](Screenshots/VehicleTypeCasualties.png)
 
 #### Highlights:
 
@@ -325,7 +325,7 @@ The Power BI dashboard provides a consolidated view of road accident performance
 
 ### 3. Road Type Analysis
 
-![Road Type Analysis](RoadType.webp)
+![Road Type Analysis](Screenshots/RoadType.png)
 
 #### Focus areas:
 
@@ -338,7 +338,7 @@ The Power BI dashboard provides a consolidated view of road accident performance
 
 ### 4. Monthly Trend Analysis
 
-![Monthly Casualty Trend](MonthlyTrend.webp)
+![Monthly Casualty Trend](Screenshots/MonthlyTrend.png)
 
 #### Key analysis:
 
@@ -349,7 +349,7 @@ The Power BI dashboard provides a consolidated view of road accident performance
 
 ### 5. Geographical Analysis
 
-![Casualties by Location](Location.webp)
+![Casualties by Location](Screenshots/Location.png)
 
 #### Insights:
 
@@ -360,7 +360,7 @@ The Power BI dashboard provides a consolidated view of road accident performance
 
 ### 6. Urban/Rural Analysis
 
-![Urban Rural Analysis](UrbanRural.webp)
+![Urban Rural Analysis](Screenshots/UrbanRural.png)
 
 #### Highlights:
 
@@ -370,7 +370,7 @@ The Power BI dashboard provides a consolidated view of road accident performance
 
 ### 7. Day/Night Analysis
 
-![Day Night Analysis](DayNight.webp)
+![Day Night Analysis](Screenshots/DayNight.png)
 
 #### Focus areas:
 
